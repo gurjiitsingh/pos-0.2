@@ -716,30 +716,38 @@ const { showToast, toastComponent } = useToast();
 
               {/* DELETE */}
 
-              <button
-                type="button"
-                disabled={processing}
-                onClick={handleDelete}
-                className="
-                  flex
-                  h-8
-                  w-8
-                  shrink-0
-                  items-center
-                  justify-center
-                  rounded-md
-                  border
-                  text-[14px]
-                  opacity-70
-                  transition
-                  hover:opacity-100
-                  active:scale-95
-                  disabled:opacity-30
-                "
-                title="Delete item"
-              >
-                🗑
-              </button>
+<button
+  type="button"
+  disabled={processing}
+  onClick={handleDelete}
+  className="
+    flex
+    h-9
+    w-9
+    shrink-0
+    items-center
+    justify-center
+    rounded-md
+    border
+    border-red-600
+    bg-red-600
+    text-white
+    text-lg
+    font-bold
+    shadow-sm
+    transition-all
+    hover:border-red-700
+    hover:bg-red-700
+    hover:shadow-md
+    active:scale-90
+    disabled:cursor-not-allowed
+    disabled:opacity-30
+  "
+  title="Delete item"
+  aria-label="Delete item"
+>
+  🗑️
+</button>
 
               {/* CANCEL KITCHEN */}
 
