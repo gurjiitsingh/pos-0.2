@@ -329,7 +329,7 @@ ipcMain.handle(
         source,
         taxCategory,
       } = payload;
-
+// console.log("print data in main----------------",data)
       const jobId = await printManager.enqueue(
         role,
         data,

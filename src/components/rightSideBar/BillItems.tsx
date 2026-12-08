@@ -66,7 +66,7 @@ export default function BillItem({
   const totalPrice =
     unitPrice * item.quantity;
 
-  const [reason, setReason] = useState("");
+  const [reason, setReason] = useState("Ordered by mistake");
   const [cancelKitchen, setCancelKitchen] = useState(false);
 
   const [migrateOpen, setMigrateOpen] = useState(false);
@@ -76,6 +76,7 @@ export default function BillItem({
   const [migrating, setMigrating] = useState(false);
   const [selectedTableNo, setSelectedTableNo] = useState("");
   const [moveQuantity, setMoveQuantity] = useState(1);
+ 
 const { showToast, toastComponent } = useToast();
   const handleDelete = async () => {
     const finalReason = reason.trim();

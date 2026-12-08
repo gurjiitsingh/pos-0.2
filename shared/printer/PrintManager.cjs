@@ -42,7 +42,7 @@ class PrintManager {
     
     const jobId = crypto.randomUUID();
 
-   // console.log("data for print----------------", data)
+   console.log("data for print----------------", data)
 
     const job = {
       id: jobId,
@@ -141,6 +141,14 @@ async handleJob(job) {
       }
 
       const transport = TransportFactory.create(config);
+
+
+//       console.log('========== BEFORE PHYSICAL PRINT ==========');
+// console.log('Transport:', transport.constructor.name);
+// console.log('Output contains NOTE:', output.includes('NOTE:'));
+// console.log('Output length:', output.length);
+// console.log('Output JSON:', JSON.stringify(output));
+
 
       const ok = await transport.printText(config, output);
 

@@ -319,7 +319,7 @@ export default function CartPanel() {
 
         }));
 
-      //  console.log("Cart to convert convertedCartData--------------------------------", convertedCartData)
+       //  console.log("Cart to convert convertedCartData--------------------------------", convertedCartData)
       // =================================================
       // CREATE KOT BATCH
       // =================================================
@@ -485,7 +485,7 @@ export default function CartPanel() {
         }));
 
 
-      console.log("kitchenItems to print----", kitchenItems)
+      // console.log("kitchenItems to print----", kitchenItems)
 
       if (kitchenItems.length > 0) {
         try {
